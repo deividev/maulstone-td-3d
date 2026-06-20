@@ -1,0 +1,11 @@
+{
+  "economy": {
+    "startingGold": 200,
+    "waveBonusBase": 25,
+    "waveBonusPerWave": 5,
+    "interestRate": 0.03,
+    "interestCap": 50,
+    "sellRefundRate": 0.70
+  },
+  "nexus": { "startingIntegrity": 20 }
+}
