@@ -1,0 +1,3 @@
+# Drop .glb / .gltf model files here. Reference them from a map object:
+#   { "id": "tree", "type": "model", "asset": "models/tree.glb", "transform": { ... } }
+# Vite serves public/ at the site root, so the asset url is "models/tree.glb".
